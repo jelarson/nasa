@@ -26,8 +26,9 @@ async function httpSubmitLaunch(launch) {
         "Content-Type": "application/json",
       },
       body: JSON.stringify(launch),
-      
+
     });
+    
   } catch (err) {
     return {
       ok: false,
