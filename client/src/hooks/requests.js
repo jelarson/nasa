@@ -30,8 +30,9 @@ async function httpSubmitLaunch(launch) {
     });
 
   } catch (err) {
-    
+
     return {
+      
       ok: false,
     };
   }
