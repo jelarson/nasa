@@ -36,9 +36,10 @@ async function httpSubmitLaunch(launch) {
       ok: false,
 
     };
-    
+
   }
 }
+
 // Delete launch with given ID.
 async function httpAbortLaunch(id) {
   try {
